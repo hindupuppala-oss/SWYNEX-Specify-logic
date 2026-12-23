@@ -1,0 +1,4 @@
+case,reset,enable,input_a,input_b,expected,observed,status
+V1 normal,0,1,1,1,1,1,PASS
+V2 missing input_b,0,1,1,,ERROR: missing input,ERROR: missing input,PASS
+V3 reset=2 (invalid),2,1,1,1,ERROR: inputs must be 0 or 1,ERROR: inputs must be 0 or 1,PASS
